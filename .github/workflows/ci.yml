@@ -73,6 +73,12 @@ jobs:
       - name: Run the quotes-validate.sh file.  This must have a 0 exit value or the workflow fails.
         run: |
           chmod +x ./quotes-validate.sh; ./quotes-validate.sh
+      
+      # Print your name.
+      - name: Display your name.
+        runs: |
+          echo "My name is Lindsay Ruckdeschel."
+
 
       # Check for runtime errors.  Note that the log file is inside of the container running on the runner, not directly on the runner itself.
       - name: Copy the error log out of the container and check for any PHP errors in the log.
