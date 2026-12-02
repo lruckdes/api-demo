@@ -76,7 +76,7 @@ jobs:
       
       # Print your name.
       - name: Display your name.
-        runs: |
+        run: |
           echo "My name is Lindsay Ruckdeschel."
 
 
